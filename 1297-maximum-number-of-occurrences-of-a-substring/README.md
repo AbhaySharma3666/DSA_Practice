@@ -32,3 +32,20 @@ It satisfies the conditions, 2 unique letters and size 3 (between minSize and ma
 	<li><code>1 &lt;= minSize &lt;= maxSize &lt;= min(26, s.length)</code></li>
 	<li><code>s</code> consists of only lowercase English letters.</li>
 </ul>
+
+---
+
+### Quick Dry Run (`s = "aababcaab"`, `maxLetters = 2`, `minSize = 3`)
+
+| `right` | Window (`left..right`) | `unique` | Valid (`unique <= 2`)? | `freqMap` Update | `maxOccurrences` |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 0 | `"a"` | 1 | Too short | — | 0 |
+| 1 | `"aa"` | 1 | Too short | — | 0 |
+| 2 | `"aab"` | 2 | Yes | `"aab": 1` | 1 |
+| 3 | `"aba"` | 2 | Yes | `"aba": 1` | 1 |
+| 4 | `"bab"` | 2 | Yes | `"bab": 1` | 1 |
+| 5 | `"abc"` | 3 | No (`3 > 2`) | — | 1 |
+| 6 | `"bca"` | 3 | No (`3 > 2`) | — | 1 |
+| 7 | `"caa"` | 2 | Yes | `"caa": 1` | 1 |
+| 8 | `"aab"` | 2 | Yes | `"aab": 2` | 2 |
+
