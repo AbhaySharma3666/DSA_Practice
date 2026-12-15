@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0645-set-mismatch](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0645-set-mismatch) |
 | [1207-unique-number-of-occurrences](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1207-unique-number-of-occurrences) |
+| [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Math
 |  |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0257-binary-tree-paths) |
 | [0680-valid-palindrome-ii](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0680-valid-palindrome-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1446-consecutive-characters](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1446-consecutive-characters) |
 ## Bracket Sequences
 |  |
@@ -420,4 +422,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 <!---LeetCode Topics End-->
