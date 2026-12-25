@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Hash Table
 |  |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0009-palindrome-number) |
 | [0319-bulb-switcher](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0973-k-closest-points-to-origin) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0565-array-nesting](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0565-array-nesting) |
+| [0672-bulb-switcher-ii](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -329,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0958-check-completeness-of-a-binary-tree) |
 ## Binary Tree
 |  |
