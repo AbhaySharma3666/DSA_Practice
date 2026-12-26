@@ -1,0 +1,11 @@
+State Tracking: You create a boolean array arr of size 100 (all initialized to false, meaning "off").
+
+Toggle Simulation: You iterate through each bulb number val in the input list bulbs. Using val - 1 to convert from 1-based bulb numbering to 0-based array indexing, you flip its state (arr[val - 1] = !arr[val - 1]).
+    An odd number of toggles leaves the bulb true (on).
+    An even number of toggles returns the bulb to false (off).
+
+Collect Results in Sorted Order: You loop through arr from index 0 to 99. Whenever arr[i] is true, you add i + 1 (converting back to 1-based numbering) to the result list. Because you iterate from 0 to 99, the output is automatically sorted in ascending order without needing Collections.sort().
+
+Complexity Analysis
+Time Complexity: $O(n + k)$, where $n$ is the size of bulbs and $k = 100$ is the fixed range of bulb numbers. Since $k$ is constant, this simplifies to $O(n)$.
+Space Complexity: $O(k)$ auxiliary space for the boolean array of size 100 (which simplifies to $O(1)$ constant space), excluding the output list.
