@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3894-traffic-signal-color](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3842-toggle-light-bulbs](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
 |  |
 | ------- |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1446-consecutive-characters](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1446-consecutive-characters) |
+| [3894-traffic-signal-color](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
