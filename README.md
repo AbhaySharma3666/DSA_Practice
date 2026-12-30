@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1584-min-cost-to-connect-all-points](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1584-min-cost-to-connect-all-points) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3842-toggle-light-bulbs](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0904-fruit-into-baskets) |
 | [1207-unique-number-of-occurrences](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1207-unique-number-of-occurrences) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3842-toggle-light-bulbs](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3842-toggle-light-bulbs) |
 ## Math
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1446-consecutive-characters](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/1446-consecutive-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
@@ -406,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/0912-sort-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AbhaySharma3666/DSA_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Quickselect
 |  |
 | ------- |
